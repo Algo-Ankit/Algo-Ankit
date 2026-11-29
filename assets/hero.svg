@@ -101,7 +101,7 @@
       font-weight="500"
       letter-spacing="1.2"
       fill="#8B8F96"
-    >RETRIEVAL HIT@1</text>
+    >PUBLIC REPOS</text>
     <text
       x="66"
       y="246"
@@ -109,14 +109,14 @@
       font-size="22"
       font-weight="700"
       fill="#E3B23C"
-    >0.857</text>
+    >49</text>
     <text
       x="66"
       y="263"
       font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
       font-size="11"
       fill="#8B8F96"
-    >vs 0.086 kw</text>
+    >AI · quant · systems</text>
 
     <!-- Readout Col 2 -->
     <text
@@ -127,7 +127,7 @@
       font-weight="500"
       letter-spacing="1.2"
       fill="#8B8F96"
-    >ORDER RISK GATE</text>
+    >AUTOMATED SUITE</text>
     <text
       x="304"
       y="246"
@@ -135,14 +135,14 @@
       font-size="22"
       font-weight="700"
       fill="#E9E6DF"
-    >9 CHECKS</text>
+    >270+ TESTS</text>
     <text
       x="304"
       y="263"
       font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
       font-size="11"
       fill="#8B8F96"
-    >zero bypass</text>
+    >strict mypy + CI</text>
 
     <!-- Readout Col 3 -->
     <text
@@ -153,22 +153,22 @@
       font-weight="500"
       letter-spacing="1.2"
       fill="#8B8F96"
-    >TESTED SYSTEMS</text>
+    >CORE FOCUS</text>
     <text
       x="542"
       y="246"
       font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="22"
+      font-size="20"
       font-weight="700"
       fill="#E9E6DF"
-    >270+ TESTS</text>
+    >LLM + BACKEND</text>
     <text
       x="542"
       y="263"
       font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
       font-size="11"
       fill="#8B8F96"
-    >strict mypy + CI</text>
+    >RAG · agents · evals</text>
 
     <!-- Bottom CTA pill + subtle contact readout -->
     <rect x="48" y="292" width="388" height="36" rx="4" fill="#FF6A13" />
@@ -274,7 +274,7 @@
       font-weight="500"
       letter-spacing="1.2"
       fill="#8B8F96"
-    >S1 0.857  ·  S2 9-GATE  ·  S3 LIVE</text>
+    >S1 RAG  ·  S2 AGENTS  ·  S3 BACKEND</text>
   </g>
 
   <!-- Crisp 1px graphite outer frame -->
