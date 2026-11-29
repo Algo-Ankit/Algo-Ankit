@@ -1,48 +1,35 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F8ACB,50:5E5CE6,100:0F2027&height=170&section=header&text=Ankit%20Anand%20Singh&fontSize=50&fontColor=ffffff&fontAlignY=34&desc=AI%20Engineer%20%C2%B7%20Data%20Scientist%20%C2%B7%20Gurgaon%2C%20India&descSize=16&descAlignY=56&animation=fadeIn" alt="Ankit Anand Singh: AI Engineer, Data Scientist" />
+  <a href="https://algo-ankit.vercel.app">
+    <img src="./banner.svg" alt="Ankit Anand Singh (Algo Ankit) | AI and Backend Systems Engineer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/AlgoAnkit"><img src="https://img.shields.io/badge/@AlgoAnkit-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://algo-ankit.vercel.app"><img src="https://img.shields.io/badge/Portfolio_%C2%B7_algo--ankit.vercel.app-FF6A13?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Portfolio: algo-ankit.vercel.app" /></a>
+  <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/"><img src="https://img.shields.io/badge/LinkedIn-15171A?style=flat-square&logo=linkedin&logoColor=E9E6DF" alt="LinkedIn" /></a>
+  <a href="https://x.com/AlgoAnkit"><img src="https://img.shields.io/badge/X_%28%40AlgoAnkit%29-15171A?style=flat-square&logo=x&logoColor=E9E6DF" alt="X (@AlgoAnkit)" /></a>
+  <a href="mailto:ankitanandat@gmail.com"><img src="https://img.shields.io/badge/Email-15171A?style=flat-square&logo=gmail&logoColor=E9E6DF" alt="Email" /></a>
 </p>
 
-<h3 align="center">AI engineer building LLM systems where a wrong answer has a price.</h3>
+NIT Jaipur graduate in Gurgaon building LLM systems where a wrong answer has a price: regulatory Q&A, trading infrastructure, and small-business agents. Currently running answer-quality evals for Niyam and building a private AI-agent startup for small shops; open to AI engineering roles and contract work via the [Ankit Anand Singh (Algo Ankit) Portfolio](https://algo-ankit.vercel.app).
 
-<p align="center">
-  Trading infrastructure · regulatory Q&A · small-business agents
-</p>
+### Selected Work
 
-### Hi, I'm Ankit
-
-I'm an AI engineer and data scientist, an NIT Jaipur graduate living in Gurgaon. 
-Right now I'm running the answer-quality evals for Niyam and building a startup around AI agents for small shops (private while it's in development). I'm open to AI engineering roles and contract work.
-
-<br/>
-
-## How I build
-
-> **The model proposes. Code decides.**
-
-LLMs extract, draft and explain. The parts that have to be right (an order, a legal deadline, a stock change) live in plain, tested code, behind a gate the model can't talk its way past. Each project below is a different place to apply that rule, and each lists where it still falls short.
-
-<br/>
-
-## Selected work
-
-| Project | What it does | Evidence |
+| Project | System | Evidence |
 |---|---|---|
-| [**Niyam**](https://github.com/Algo-Ankit/Niyam) | Answers F-1 OPT questions with the regulation paragraph cited and every deadline computed in code | Retrieval hit@1 0.857 vs 0.086 for keyword · 108 tests · `mypy --strict` · [results write-up](https://github.com/Algo-Ankit/Niyam/blob/main/RESULTS.md) |
-| [**AlphaSwarm**](https://github.com/Algo-Ankit/AlphaSwarm) | An LLM writes a trading strategy, a sandbox runs it, and a risk gate decides whether it can reach your broker | 9-check risk gate on every order path · 117 tests (28 on the sandbox) · CI · [architecture doc](https://github.com/Algo-Ankit/AlphaSwarm/blob/main/ARCHITECTURE.md) · [quant maths](https://github.com/Algo-Ankit/AlphaSwarm/blob/main/docs/QUANT_MATH.md) |
-| [**agent-towhatsapp**](https://github.com/Algo-Ankit/agent-towhatsapp) | Lets a shop owner manage inventory over WhatsApp, with risky changes held for a "YES" | Webhook signature checked before parsing · retry de-duplication · demo-grade |
-| [**TradeProject**](https://github.com/Algo-Ankit/TradeProject) | Event-driven research stack for NSE India (paper only) | Deflated Sharpe validation · 45 tests · early stage |
-| [**claude-code-local-models-runtime**](https://github.com/Algo-Ankit/claude-code-local-models-runtime) | Runs Claude Code on local Ollama models in an isolated config | VRAM sizing worked through for 6–16 GB cards |
+| [**Niyam**](https://github.com/Algo-Ankit/Niyam) | F-1 OPT work-rules assistant over 8 CFR 214.2(f); deadlines computed in code, paragraphs cited | `hit@1 0.857 vs 0.086 keyword · 108 tests · mypy --strict` ([results](https://github.com/Algo-Ankit/Niyam/blob/main/RESULTS.md)) |
+| [**AlphaSwarm**](https://github.com/Algo-Ankit/AlphaSwarm) | Multi-tenant LLM strategy builder with RestrictedPython sandbox and 9-check risk gate | `117 tests (28 sandbox) · CI` ([arch](https://github.com/Algo-Ankit/AlphaSwarm/blob/main/ARCHITECTURE.md) · [math](https://github.com/Algo-Ankit/AlphaSwarm/blob/main/docs/QUANT_MATH.md)) |
+| [**agent-towhatsapp**](https://github.com/Algo-Ankit/agent-towhatsapp) | WhatsApp Cloud API inventory & support bridge holding risky edits for owner "YES" | `Raw-body HMAC check · retry de-dupe · demo-grade` |
+| [**TradeProject**](https://github.com/Algo-Ankit/TradeProject) | Event-driven NSE India research stack (OFI, VPIN, Black-Scholes Greeks, Kalman pairs) | `Deflated Sharpe · 45 tests · paper only` |
+| [**claude-code-local-models-runtime**](https://github.com/Algo-Ankit/claude-code-local-models-runtime) | Isolated Claude Code wrapper for local Ollama models with GPU cleanup | `32K ctx · VRAM sizing for 6-16 GB GPUs` |
 
-<br/>
+### System Architectures
 
-### Niyam: OPT work-rules assistant
+<details>
+<summary><strong>Niyam</strong> · F-1 OPT work-rules assistant (8 CFR 214.2(f) RAG + deterministic date engine)</summary>
 
-F-1 students describe their situation in plain words. Niyam returns the rules that apply from 8 CFR 214.2(f), with the paragraph cited, every deadline as a date, and the unemployment days used against the 90-day limit. A model never produces a date: it extracts facts and writes the explanation, and code computes the dates and checks the output.
+- **Engineering:** Models extract typed `StudentFacts` and draft explanations from retrieved provisions only; deterministic code computes all dates and unemployment day counts, while an output gate verifies citations and dates (`hit@1` `0.857` vector vs `0.086` keyword on a 35-question split; reranking lifts `0.900` to `0.983` on a 60-question dev split, marginal bootstrap CI).
+- **Known limits:** The output check validates citations and dates rather than sentence-level grounding; eval splits are author-written, and whole-pipeline evals are built but not yet run.
 
 ```mermaid
 flowchart LR
@@ -78,28 +65,25 @@ flowchart LR
     GATE -->|"pass"| OUT
     GATE -.->|"reject"| EXP
 
-    classDef client fill:#1F8ACB,stroke:#0B3C5D,color:#fff
-    classDef agent fill:#5E5CE6,stroke:#2A2870,color:#fff
-    classDef exec fill:#FF6F00,stroke:#7A3500,color:#fff
-    classDef data fill:#336791,stroke:#12293D,color:#fff
-    classDef ext fill:#37814A,stroke:#12331D,color:#fff
-    class Q client
-    class EX,EXP agent
-    class RULE,GATE exec
-    class VEC,RR data
-    class OUT ext
+    classDef entry fill:#15171A,stroke:#E9E6DF,color:#E9E6DF
+    classDef model fill:#1E2025,stroke:#8B8F96,color:#E9E6DF
+    classDef gate fill:#FF6A13,stroke:#FF6A13,color:#0A0B0D
+    classDef store fill:#15171A,stroke:#2B2E33,color:#E9E6DF
+    classDef out fill:#15171A,stroke:#E3B23C,color:#E3B23C
+    class Q entry
+    class EX,EXP model
+    class RULE,GATE gate
+    class VEC,RR store
+    class OUT out
 ```
 
-- **Measured:** on a 35-question test split I wrote myself, vector retrieval gets hit@1 0.857 against 0.086 for keyword search. Hybrid fusion did worse than vector alone, and the write-up says so. Reranking lifts hit@1 from 0.900 to 0.983 on a 60-question dev split, but the bootstrap interval's lower bound is zero, so I call that gain marginal.
-- **Known limits:** the output check validates citations and dates, not whether every sentence is supported by the provisions. The eval sets are mine, not an external benchmark, and the whole-pipeline evals are built but not yet run.
+</details>
 
-<sub>Python 3.12 · Gemini · pgvector · PostgreSQL · pytest · mypy</sub>
+<details>
+<summary><strong>AlphaSwarm</strong> · Multi-tenant LLM trading platform (RestrictedPython sandbox + 9-check risk gate)</summary>
 
-<br/>
-
-### AlphaSwarm: an LLM writes the strategy, a risk gate decides whether it trades
-
-A multi-tenant trading platform. You describe a strategy in English, an agent writes it as Python, a hardened sandbox runs it, and a backtester tests it against realistic fills. Only then can it reach your own broker account. AlphaSwarm never holds funds.
+- **Engineering:** `verify_order_intent()` enforces 9 checks (including a 3% gap-safety margin with no live tick) across the backtester, live executor, and Celery workers; backtests cap fills at 10% volume, model sqrt impact, fill gapped stops adversely, accrue short-borrow cost, and compute true downside RMS Sortino.
+- **Known limits:** Tenant isolation is enforced by repository convention rather than database-level RLS, and there is no public demo yet.
 
 ```mermaid
 flowchart LR
@@ -140,31 +124,25 @@ flowchart LR
     CELERY --> PG
     CELERY <--> RD
 
-    classDef client fill:#1F8ACB,stroke:#0B3C5D,color:#fff
-    classDef control fill:#009688,stroke:#00443F,color:#fff
-    classDef agent fill:#5E5CE6,stroke:#2A2870,color:#fff
-    classDef exec fill:#FF6F00,stroke:#7A3500,color:#fff
-    classDef data fill:#336791,stroke:#12293D,color:#fff
-    classDef ext fill:#37814A,stroke:#12331D,color:#fff
-    class UI client
-    class API,VAULT control
-    class LLM,SBX agent
-    class CELERY,BT,RISK exec
-    class PG,RD data
-    class BROKER ext
+    classDef entry fill:#15171A,stroke:#E9E6DF,color:#E9E6DF
+    classDef model fill:#1E2025,stroke:#8B8F96,color:#E9E6DF
+    classDef gate fill:#FF6A13,stroke:#FF6A13,color:#0A0B0D
+    classDef store fill:#15171A,stroke:#2B2E33,color:#E9E6DF
+    classDef out fill:#15171A,stroke:#E3B23C,color:#E3B23C
+    class UI entry
+    class LLM model
+    class SBX,RISK gate
+    class API,VAULT,CELERY,BT,PG,RD store
+    class BROKER out
 ```
 
-- **One gate, no bypass:** `verify_order_intent()` runs 9 checks, including a 3% gap-safety margin when no live tick exists. The backtester, the live executor and the worker all call the same function.
-- **Backtests that don't flatter:** fills are capped at 10% of volume, gapped stops fill at the adverse open, short-borrow cost accrues, and Sortino uses true downside RMS.
-- **Known limits:** tenant isolation is enforced by repository convention rather than by the database, and there's no public demo yet.
+</details>
 
-<sub>FastAPI · Celery · PostgreSQL · Redis · Microsoft Agent Framework · Next.js · Docker · GitHub Actions</sub>
+<details>
+<summary><strong>agent-towhatsapp</strong> · WhatsApp shop inventory & support bridge (raw-body HMAC + owner confirmation gate)</summary>
 
-<br/>
-
-### agent-towhatsapp: a small shop's inventory over WhatsApp
-
-A FastAPI bridge between the WhatsApp Cloud API and two handlers, one for inventory and one for support. Risky changes (price edits, zero stock) wait for the owner's "YES".
+- **Engineering:** Validates `X-Hub-Signature-256` against the raw request body (returning `401` before JSON parsing) and acknowledges webhooks immediately while processing in the background with message-ID de-duplication to prevent Meta retries.
+- **Known limits:** Routing is keyword-based, media messages are acknowledged without processing, and there are no automated tests yet.
 
 ```mermaid
 flowchart LR
@@ -195,33 +173,25 @@ flowchart LR
     SUP --> SEND
     PEND -->|"confirmed"| SEND
 
-    classDef client fill:#1F8ACB,stroke:#0B3C5D,color:#fff
-    classDef control fill:#009688,stroke:#00443F,color:#fff
-    classDef agent fill:#5E5CE6,stroke:#2A2870,color:#fff
-    classDef data fill:#336791,stroke:#12293D,color:#fff
-    classDef ext fill:#37814A,stroke:#12331D,color:#fff
-    class META client
-    class SIG,DEDUPE control
-    class ROUTER,INV,SUP agent
-    class PEND data
-    class SEND ext
+    classDef entry fill:#15171A,stroke:#E9E6DF,color:#E9E6DF
+    classDef model fill:#1E2025,stroke:#8B8F96,color:#E9E6DF
+    classDef gate fill:#FF6A13,stroke:#FF6A13,color:#0A0B0D
+    classDef store fill:#15171A,stroke:#2B2E33,color:#E9E6DF
+    classDef out fill:#15171A,stroke:#E3B23C,color:#E3B23C
+    class META entry
+    class ROUTER,INV,SUP model
+    class SIG gate
+    class DEDUPE,PEND store
+    class SEND out
 ```
 
-- **Careful edge:** the signature is checked on the raw body, so a forged request gets a 401 before anything is parsed. The webhook acknowledges at once and works in the background, so a slow handler never triggers Meta's retries.
-- **Known limits:** routing is keyword-based, media messages are acknowledged but not processed, and there are no tests yet.
-
-<sub>Python · FastAPI · WhatsApp Cloud API</sub>
-
-<br/>
+</details>
 
 <details>
-<summary><b>More architecture:</b> TradeProject and claude-code-local-models-runtime</summary>
+<summary><strong>TradeProject</strong> · Event-driven NSE India research stack (VPIN, OFI, Greeks, Kalman, Deflated Sharpe)</summary>
 
-<br/>
-
-#### [TradeProject](https://github.com/Algo-Ankit/TradeProject): NSE India research stack (paper only)
-
-The feed, features, Deflated Sharpe check and backtester work end to end. The kill switch and pre-trade checks are built and unit-tested but not yet wired into a live order path, so they're shown dashed. About 7 commits and no CI yet.
+- **Engineering:** Asyncio feed, tick validator, ClickHouse tick store, microstructure features (50-bucket VPIN, OFI, Newton-IV Black-Scholes Greeks, Kalman pairs hedge ratio), sqrt-impact depth-capped backtester, and walk-forward Deflated Sharpe validation run end to end (45 tests).
+- **Known limits:** Early stage (~7 commits, no CI yet, paper only); the 5% daily drawdown kill switch and order manager are built and unit-tested but not yet wired into a live order path.
 
 ```mermaid
 flowchart LR
@@ -262,19 +232,25 @@ flowchart LR
     STRAT -.-> KILL
     KILL -.-> EXEC
 
-    classDef client fill:#1F8ACB,stroke:#0B3C5D,color:#fff
-    classDef control fill:#009688,stroke:#00443F,color:#fff
-    classDef agent fill:#5E5CE6,stroke:#2A2870,color:#fff
-    classDef exec fill:#FF6F00,stroke:#7A3500,color:#fff
-    classDef data fill:#336791,stroke:#12293D,color:#fff
-    class FEED client
-    class VAL,BUS control
-    class VPIN,OFI,GRK,STRAT agent
-    class KILL,EXEC exec
-    class CH,BT,DSR data
+    classDef entry fill:#15171A,stroke:#E9E6DF,color:#E9E6DF
+    classDef model fill:#1E2025,stroke:#8B8F96,color:#E9E6DF
+    classDef gate fill:#FF6A13,stroke:#FF6A13,color:#0A0B0D
+    classDef store fill:#15171A,stroke:#2B2E33,color:#E9E6DF
+    classDef out fill:#15171A,stroke:#E3B23C,color:#E3B23C
+    class FEED entry
+    class VPIN,OFI,GRK,STRAT model
+    class VAL,KILL gate
+    class BUS,CH,BT store
+    class DSR,EXEC out
 ```
 
-#### [claude-code-local-models-runtime](https://github.com/Algo-Ankit/claude-code-local-models-runtime): Claude Code on a local GPU
+</details>
+
+<details>
+<summary><strong>claude-code-local-models-runtime</strong> · Isolated Claude Code wrapper for local Ollama (32K ctx + VRAM cleanup)</summary>
+
+- **Engineering:** Launches Claude Code (`--fast` / `--heavy`) inside a scoped env and separate config directory talking to Ollama `:11434` (Anthropic-compatible API, 32K ctx, q8 KV cache), then unsets env and stops Ollama via exit trap.
+- **Known limits:** Requires local Ollama and 6-16 GB class GPU VRAM sizing; throughput and context remain bounded by single-GPU hardware.
 
 ```mermaid
 flowchart LR
@@ -289,32 +265,23 @@ flowchart LR
     CC <-->|"Anthropic-compatible API"| OLL
     WRAP -.->|"finally / trap"| CLEAN
 
-    classDef client fill:#1F8ACB,stroke:#0B3C5D,color:#fff
-    classDef control fill:#009688,stroke:#00443F,color:#fff
-    classDef agent fill:#5E5CE6,stroke:#2A2870,color:#fff
-    classDef data fill:#336791,stroke:#12293D,color:#fff
-    classDef exec fill:#FF6F00,stroke:#7A3500,color:#fff
-    class USER client
-    class WRAP control
-    class CC agent
-    class OLL data
-    class CLEAN exec
+    classDef entry fill:#15171A,stroke:#E9E6DF,color:#E9E6DF
+    classDef model fill:#1E2025,stroke:#8B8F96,color:#E9E6DF
+    classDef gate fill:#FF6A13,stroke:#FF6A13,color:#0A0B0D
+    classDef store fill:#15171A,stroke:#2B2E33,color:#E9E6DF
+    classDef out fill:#15171A,stroke:#E3B23C,color:#E3B23C
+    class USER entry
+    class CC model
+    class WRAP gate
+    class OLL store
+    class CLEAN out
 ```
 
 </details>
 
-<br/>
+---
 
-## Building
-
-I'm building a startup around AI agents for small shops. It's private while it's in development, so there's no repo to link yet. If you run a small shop or sell to them, I'd like to hear what's painful.
-
-<br/>
-
-## Get in touch
-
-If you're hiring for AI engineering, or you have a problem where LLM output has to be right, a [LinkedIn message](https://www.linkedin.com/in/ankit-anand-singh-27076b262/) is the fastest way to reach me. A short description of the problem is enough.
-
-<br/>
-
-<sub>**Stack:** Python, TypeScript, C++ · FastAPI, Celery, Next.js · PostgreSQL, pgvector, Redis · Microsoft Agent Framework, Gemini, Ollama · pytest, mypy, Docker, GitHub Actions. I also practise competitive programming in C++ ([LeetCode](https://github.com/Algo-Ankit/Leetcode_Solutions), [DSA](https://github.com/Algo-Ankit/DSA)) and play tennis.</sub>
+<sub>
+<strong>Stack:</strong> Python · TypeScript · C++ | FastAPI · Celery · Next.js · Astro | PostgreSQL · pgvector · Redis | Gemini · Ollama · Docker · GitHub Actions<br/>
+<strong>C++ CP:</strong> <a href="https://github.com/Algo-Ankit/Leetcode_Solutions">LeetCode</a> · <a href="https://github.com/Algo-Ankit/DSA">DSA</a> | Reach out via <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/">LinkedIn</a> or <a href="mailto:ankitanandat@gmail.com">ankitanandat@gmail.com</a>
+</sub>
