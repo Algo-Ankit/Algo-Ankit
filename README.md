@@ -1,27 +1,31 @@
 <p align="center">
   <a href="https://algo-ankit.vercel.app">
-    <img src="./banner.svg" alt="Ankit Anand Singh (Algo Ankit) | AI and Backend Systems Engineer" width="100%" />
+    <img src="./assets/hero.svg" alt="Ankit Anand Singh (Algo-Ankit) | AI and Backend Systems Engineer" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://algo-ankit.vercel.app"><img src="https://img.shields.io/badge/Portfolio_%C2%B7_algo--ankit.vercel.app-FF6A13?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Portfolio: algo-ankit.vercel.app" /></a>
-  <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/"><img src="https://img.shields.io/badge/LinkedIn-15171A?style=flat-square&logo=linkedin&logoColor=E9E6DF" alt="LinkedIn" /></a>
-  <a href="https://x.com/AlgoAnkit"><img src="https://img.shields.io/badge/X_%28%40AlgoAnkit%29-15171A?style=flat-square&logo=x&logoColor=E9E6DF" alt="X (@AlgoAnkit)" /></a>
-  <a href="mailto:ankitanandat@gmail.com"><img src="https://img.shields.io/badge/Email-15171A?style=flat-square&logo=gmail&logoColor=E9E6DF" alt="Email" /></a>
+  <a href="https://algo-ankit.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio: algo-ankit.vercel.app" width="24%" /></a>
+  <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: Ankit Anand Singh" width="24%" /></a>
+  <a href="https://x.com/AlgoAnkit"><img src="./assets/btn-x.svg" alt="X / Twitter: @AlgoAnkit" width="24%" /></a>
+  <a href="mailto:ankitanandat@gmail.com"><img src="./assets/btn-email.svg" alt="Email: ankitanandat@gmail.com" width="24%" /></a>
 </p>
 
-NIT Jaipur graduate in Gurgaon building LLM systems where a wrong answer has a price: regulatory Q&A, trading infrastructure, and small-business agents. Currently running answer-quality evals for Niyam and building a private AI-agent startup for small shops; open to AI engineering roles and contract work via the [Ankit Anand Singh (Algo Ankit) Portfolio](https://algo-ankit.vercel.app).
+<p align="center">
+  <a href="https://github.com/Algo-Ankit/Niyam"><img src="./assets/card-niyam.svg" alt="Niyam: Regulatory RAG over 8 CFR 214.2(f)" width="49%" /></a>
+  <a href="https://github.com/Algo-Ankit/AlphaSwarm"><img src="./assets/card-alphaswarm.svg" alt="AlphaSwarm: Multi-tenant LLM trading platform" width="49%" /></a>
+</p>
 
-### Selected Work
+<p align="center">
+  <a href="https://github.com/Algo-Ankit/agent-towhatsapp"><img src="./assets/card-whatsapp.svg" alt="agent-towhatsapp: WhatsApp Cloud API commerce bridge" width="49%" /></a>
+  <a href="https://github.com/Algo-Ankit/TradeProject"><img src="./assets/card-trade.svg" alt="TradeProject: Event-driven NSE India research stack" width="49%" /></a>
+</p>
 
-| Project | System | Evidence |
-|---|---|---|
-| [**Niyam**](https://github.com/Algo-Ankit/Niyam) | F-1 OPT work-rules assistant over 8 CFR 214.2(f); deadlines computed in code, paragraphs cited | `hit@1 0.857 vs 0.086 keyword · 108 tests · mypy --strict` ([results](https://github.com/Algo-Ankit/Niyam/blob/main/RESULTS.md)) |
-| [**AlphaSwarm**](https://github.com/Algo-Ankit/AlphaSwarm) | Multi-tenant LLM strategy builder with RestrictedPython sandbox and 9-check risk gate | `117 tests (28 sandbox) · CI` ([arch](https://github.com/Algo-Ankit/AlphaSwarm/blob/main/ARCHITECTURE.md) · [math](https://github.com/Algo-Ankit/AlphaSwarm/blob/main/docs/QUANT_MATH.md)) |
-| [**agent-towhatsapp**](https://github.com/Algo-Ankit/agent-towhatsapp) | WhatsApp Cloud API inventory & support bridge holding risky edits for owner "YES" | `Raw-body HMAC check · retry de-dupe · demo-grade` |
-| [**TradeProject**](https://github.com/Algo-Ankit/TradeProject) | Event-driven NSE India research stack (OFI, VPIN, Black-Scholes Greeks, Kalman pairs) | `Deflated Sharpe · 45 tests · paper only` |
-| [**claude-code-local-models-runtime**](https://github.com/Algo-Ankit/claude-code-local-models-runtime) | Isolated Claude Code wrapper for local Ollama models with GPU cleanup | `32K ctx · VRAM sizing for 6-16 GB GPUs` |
+<p align="center">
+  <a href="https://github.com/Algo-Ankit/claude-code-local-models-runtime">
+    <img src="./assets/card-more.svg" alt="claude-code-local-models-runtime and AI Agents for Small Shops" width="100%" />
+  </a>
+</p>
 
 ### System Architectures
 
@@ -139,7 +143,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>agent-towhatsapp</strong> · WhatsApp shop inventory & support bridge (raw-body HMAC + owner confirmation gate)</summary>
+<summary><strong>agent-towhatsapp</strong> · WhatsApp shop inventory &amp; support bridge (raw-body HMAC + owner confirmation gate)</summary>
 
 - **Engineering:** Validates `X-Hub-Signature-256` against the raw request body (returning `401` before JSON parsing) and acknowledges webhooks immediately while processing in the background with message-ID de-duplication to prevent Meta retries.
 - **Known limits:** Routing is keyword-based, media messages are acknowledged without processing, and there are no automated tests yet.
@@ -281,7 +285,4 @@ flowchart LR
 
 ---
 
-<sub>
-<strong>Stack:</strong> Python · TypeScript · C++ | FastAPI · Celery · Next.js · Astro | PostgreSQL · pgvector · Redis | Gemini · Ollama · Docker · GitHub Actions<br/>
-<strong>C++ CP:</strong> <a href="https://github.com/Algo-Ankit/Leetcode_Solutions">LeetCode</a> · <a href="https://github.com/Algo-Ankit/DSA">DSA</a> | Reach out via <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/">LinkedIn</a> or <a href="mailto:ankitanandat@gmail.com">ankitanandat@gmail.com</a>
-</sub>
+<sub>[Ankit Anand Singh (Algo Ankit) Portfolio](https://algo-ankit.vercel.app) · <strong>Stack:</strong> Python · TypeScript · C++ · FastAPI · Celery · Next.js · PostgreSQL · pgvector · Redis · Gemini · Ollama · Docker · GitHub Actions · <strong>C++ CP:</strong> <a href="https://github.com/Algo-Ankit/Leetcode_Solutions">LeetCode</a> · <a href="https://github.com/Algo-Ankit/DSA">DSA</a></sub>
