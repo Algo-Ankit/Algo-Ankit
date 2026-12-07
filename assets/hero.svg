@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Ankit Anand Singh, AI and Backend Systems Engineer"><defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3B3B5C"/><stop offset="0.5" stop-color="#25253A"/><stop offset="1" stop-color="#1A1A28"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="1198" height="438" rx="28"/></clipPath>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" opacity="0.07"/>
+  </pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="438" rx="28" fill="#0A0A10" stroke="url(#edge)" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="438" rx="28" fill="url(#dots)"/>
+<g clip-path="url(#clip)">
+<circle cx="980" cy="120" r="210" fill="#8B5CF6" opacity="0.10">
+  <animate attributeName="r" values="190;240;190" dur="9s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1100" cy="380" r="160" fill="#22D3EE" opacity="0.06">
+  <animate attributeName="r" values="150;190;150" dur="11s" repeatCount="indefinite"/>
+</circle>
+</g>
+
+<rect x="64" y="64" width="290" height="38" rx="19" fill="#0F2A1E" stroke="#1F6F48"/>
+<circle cx="88" cy="83" r="6" fill="#4ADE80">
+  <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="104" y="89" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="500" fill="#86EFAC" text-anchor="start" >Open to AI &amp; backend roles</text>
+
+<text x="62" y="184" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="700" fill="#F1F1F6" text-anchor="start" letter-spacing="-1.5">Ankit Anand Singh</text>
+<text x="64" y="236" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="url(#g)" text-anchor="start" >AI &amp; Backend Systems Engineer</text>
+<text x="64" y="296" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="400" fill="#9C9CB0" text-anchor="start" >I build LLM systems where a wrong answer has a price.</text>
+<text x="64" y="328" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#F1F1F6" text-anchor="start" >The model proposes. Code decides.</text>
+<text x="64" y="392" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="14" font-weight="500" fill="#6A6A80" text-anchor="start" letter-spacing="1.5">NIT JAIPUR  ·  GURGAON, INDIA  ·  RAG · AGENTS · QUANT</text>
+
+<path d="M980 182 L980 218 M980 282 L980 318" stroke="#3A3A55" stroke-width="2" stroke-dasharray="4 6"/>
+<rect x="830" y="118" width="300" height="64" rx="16" fill="#101019" stroke="#2E2E46" stroke-width="1.2"/><circle cx="862" cy="150" r="6" fill="#3A3A55"/><text x="884" y="146" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#F1F1F6" text-anchor="start" >LLM proposes</text><text x="884" y="168" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="14" font-weight="400" fill="#6A6A80" text-anchor="start" >model · draft</text><rect x="830" y="218" width="300" height="64" rx="16" fill="#101019" stroke="url(#g)" stroke-width="2"/><circle cx="862" cy="250" r="6" fill="url(#g)"/><text x="884" y="246" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#F1F1F6" text-anchor="start" >Code decides</text><text x="884" y="268" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="14" font-weight="400" fill="#6A6A80" text-anchor="start" >rules · checks · gates</text><rect x="830" y="318" width="300" height="64" rx="16" fill="#101019" stroke="#2E2E46" stroke-width="1.2"/><circle cx="862" cy="350" r="6" fill="#3A3A55"/><text x="884" y="346" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#F1F1F6" text-anchor="start" >Safe action</text><text x="884" y="368" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Consolas,Menlo,monospace" font-size="14" font-weight="400" fill="#6A6A80" text-anchor="start" >cited · verified</text>
+<circle r="5" fill="#22D3EE">
+  <animateMotion dur="2.6s" repeatCount="indefinite" path="M980 182 L980 218 L980 282 L980 318"/>
+  <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/>
+</circle>
+</svg>

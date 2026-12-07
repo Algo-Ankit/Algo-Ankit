@@ -1,33 +1,27 @@
-### Hi, I'm Ankit 👋
+<a href="https://algo-ankit.vercel.app"><img src="./assets/hero.svg" alt="Ankit Anand Singh, AI and Backend Systems Engineer. The model proposes, code decides." width="100%" /></a>
 
-**AI & Backend Engineer** · NIT Jaipur · Gurgaon, India
+<p align="center">
+  <a href="https://algo-ankit.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio" width="23%" /></a>
+  <a href="https://www.linkedin.com/in/ankit-anand-singh-27076b262/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="23%" /></a>
+  <a href="https://x.com/AlgoAnkit"><img src="./assets/btn-x.svg" alt="X / Twitter" width="23%" /></a>
+  <a href="mailto:ankitanandat@gmail.com"><img src="./assets/btn-email.svg" alt="Email" width="23%" /></a>
+</p>
 
-I build LLM systems where a wrong answer has a cost, so plain code checks what the model says before anyone acts on it. Right now that means regulatory search over legal text, risk checks for trading systems, and AI agents for small shops.
+<br />
 
-🟢 **Open to AI / backend engineering roles and contract work.**
+<p align="center">
+  <a href="https://github.com/Algo-Ankit/Niyam"><img src="./assets/card-niyam.svg" alt="Niyam: regulatory RAG for F-1 work rules" width="49%" /></a>
+  <a href="https://github.com/Algo-Ankit/AlphaSwarm"><img src="./assets/card-alphaswarm.svg" alt="AlphaSwarm: LLM trading platform with a 9-check risk gate" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Algo-Ankit/TradeProject"><img src="./assets/card-trade.svg" alt="TradeProject: NSE India quant research engine" width="49%" /></a>
+  <a href="https://github.com/Algo-Ankit/agent-towhatsapp"><img src="./assets/card-whatsapp.svg" alt="agent-towhatsapp: WhatsApp commerce agent" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Algo-Ankit/gh-pr-preflight"><img src="./assets/mini-preflight.svg" alt="gh-pr-preflight: checks GitHub issues for competing PRs" width="49%" /></a>
+  <a href="https://github.com/Algo-Ankit/claude-code-local-models-runtime"><img src="./assets/mini-local.svg" alt="claude-code-local-models-runtime" width="49%" /></a>
+</p>
 
-[Portfolio](https://algo-ankit.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ankit-anand-singh-27076b262/) · [X](https://x.com/AlgoAnkit) · [Email](mailto:ankitanandat@gmail.com)
+<br />
 
----
-
-#### Featured projects
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**Niyam**](https://github.com/Algo-Ankit/Niyam) | Answers F-1 student work-rule questions from US regulations (8 CFR 214.2(f)). The model explains; code computes every date and day count, and an output check verifies citations. | Python · pgvector · Gemini · 108 tests |
-| [**AlphaSwarm**](https://github.com/Algo-Ankit/AlphaSwarm) | Multi-tenant platform that turns plain-English trading ideas into strategies, runs them in a sandbox, and blocks unsafe orders with a 9-check risk gate. | FastAPI · Celery · RestrictedPython · 117 tests |
-| [**TradeProject**](https://github.com/Algo-Ankit/TradeProject) | Event-driven research stack for NSE India: tick storage, market-microstructure signals, option Greeks, and walk-forward backtests. | asyncio · ClickHouse · C++ · 45 tests |
-| [**agent-towhatsapp**](https://github.com/Algo-Ankit/agent-towhatsapp) | WhatsApp assistant for shop inventory and support, with signed-webhook checks, retry de-duplication, and owner confirmation before actions. | FastAPI · WhatsApp Cloud API |
-| [**gh-pr-preflight**](https://github.com/Algo-Ankit/gh-pr-preflight) | CLI and GitHub Action that checks an issue for competing PRs and contribution rules before you spend time fixing it. | Python · GitHub GraphQL API |
-| [**claude-code-local-models-runtime**](https://github.com/Algo-Ankit/claude-code-local-models-runtime) | Runs Claude Code against local Ollama models in an isolated config, sized for 6–16 GB GPUs. | PowerShell · Ollama |
-
-#### Tech
-
-**Languages** Python · TypeScript · C++  
-**Backend** FastAPI · Celery · PostgreSQL · Redis · ClickHouse  
-**AI** RAG · pgvector · Gemini · Ollama · evals  
-**Tooling** Docker · GitHub Actions · mypy · pytest
-
-#### Also
-
-Competitive programming in C++: [LeetCode solutions](https://github.com/Algo-Ankit/Leetcode_Solutions) · [DSA](https://github.com/Algo-Ankit/DSA)
+<img src="./assets/stack.svg" alt="Stack: Python, TypeScript, C++, FastAPI, Celery, PostgreSQL, Redis, RAG, pgvector, Gemini, Ollama, ClickHouse, Docker" width="100%" />
