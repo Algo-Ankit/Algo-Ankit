@@ -1,4 +1,4 @@
-<a href="https://algo-ankit.vercel.app"><img src="./assets/hero.svg" alt="Ankit Anand Singh, AI and Backend Systems Engineer. The model proposes, code decides." width="100%" /></a>
+<a href="https://algo-ankit.vercel.app"><img src="./assets/hero.svg" alt="Ankit Anand Singh, AI Engineer: RAG, agents and evals. Open to AI engineering and data science roles." width="100%" /></a>
 
 <p align="center">
   <a href="https://algo-ankit.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio" width="23%" /></a>
@@ -6,6 +6,8 @@
   <a href="https://x.com/AlgoAnkit"><img src="./assets/btn-x.svg" alt="X / Twitter" width="23%" /></a>
   <a href="mailto:ankitanandat@gmail.com"><img src="./assets/btn-email.svg" alt="Email" width="23%" /></a>
 </p>
+
+<img src="./assets/focus.svg" alt="What I work on: AI systems engineering, GenAI and LLM apps, agentic systems, ML engineering, forward deployed engineering, data science" width="100%" />
 
 <br />
 
@@ -24,4 +26,4 @@
 
 <br />
 
-<img src="./assets/stack.svg" alt="Stack: Python, TypeScript, C++, FastAPI, Celery, PostgreSQL, Redis, RAG, pgvector, Gemini, Ollama, ClickHouse, Docker" width="100%" />
+<img src="./assets/skills.svg" alt="Skills: GenAI and LLMs, agentic systems, RAG and retrieval, evals and LLMOps, ML and data science, backend and systems, cloud and delivery" width="100%" />
